@@ -1,0 +1,1 @@
+"""İSG ekipman kontrolü."""
