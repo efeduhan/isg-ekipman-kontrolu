@@ -2,7 +2,7 @@
 
 Fotoğraftaki her kişinin baretini ve yeleğini kontrol eden derin öğrenme uygulaması. Her kişi için üç karardan birini verir: **uygun**, **uygun değil** veya **kontrol edin**.
 
-Derin öğrenme dersi projesi: Nurefşan Ceren Doğan, Canan Mutlu, Efe Duhan Alpay
+Derin öğrenme dersi projesi: Nurefşan Ceren Doğan, Canan Mutlu, Efe Duhan Alpay.
 
 ## Çalıştırma
 
