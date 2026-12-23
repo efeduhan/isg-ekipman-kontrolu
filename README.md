@@ -25,7 +25,7 @@ Kurulumdan sonra `baslat.bat` dosyasına çift tıklamak yeterlidir.
 
 ## Sonuçlar (test seti)
 
-| Ölçüt | Değer |
+| Ölçüt | Değer |.
 |---|---|
 | mAP50 / mAP50-95 | 0,782 / 0,495 |
 | Durumu net 144 kişiden doğru karar | 118 (%82) |
